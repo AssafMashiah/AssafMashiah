@@ -18,14 +18,6 @@ I have many ideas. Most of them are probably bad. That's statistics.
 
 ---
 
-### What I'm building
-
-- **[thriv.es](https://thriv.es)** — AI agents for small business owners. Strategic guidance that used to cost a fortune, now in your pocket
-- **[buildingis.art](https://buildingis.art)** — Thoughts on building: products, teams, and ideas
-- **[Writing](https://assafmashiah.substack.com)** — AI, philosophy, and the intersection of the two
-
----
-
 ### Background
 
 - Started as a mobile developer in 2011
